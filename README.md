@@ -24,8 +24,6 @@ The complete proofs of Propositions 1–6 are in the Supplementary Material of t
 - [Result files](#result-files)
 - [Protocol notes](#protocol-notes)
 - [Computational cost](#computational-cost)
-- [Citation](#citation)
-- [License](#license)
 
 ---
 
@@ -282,26 +280,3 @@ Every experiment writes a JSON array with one record per (method, seed). The fie
 
 A single GIPO run (2 restarts × 120 iterations × 2 trajectories) takes 45–85 seconds on one CPU core, depending on the dimension of the parameter vector (23 for Banknote, 121 for Wine). A metaheuristic run takes 2–7 seconds. The full experimental grid of the paper is a few CPU-hours.
 
----
-
-## Citation
-
-If you use this code, please cite the paper:
-
-```bibtex
-@article{gipo2026,
-  title   = {Grey-Interval Policy Optimisation: Learning Whitening Weight Functions
-             for Small-Sample Classification},
-  journal = {Grey Systems: Theory and Application},
-  year    = {2026},
-  note    = {Manuscript}
-}
-```
-
-Please fill in the author names, volume and DOI once the paper is published.
-
----
-
-## License
-
-Released under the MIT License. If you use the code in academic work, please cite the paper.
